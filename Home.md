@@ -1,0 +1,2 @@
+Welcome to the funcaptcha wiki!
+解析har通信获取arkosetoken,har放harDirPath目录下
